@@ -1,8 +1,8 @@
 {
   "slug": "smart-citizen",
   "source": "Smart Citizen API (api.smartcitizen.me/v0/devices, near+within)",
-  "fetched_at": "2026-11-23T18:14:48.541Z",
-  "observation_date": "2026-11-23",
+  "fetched_at": "2026-11-30T19:18:37.488Z",
+  "observation_date": "2026-11-30",
   "binds_to": {
     "cell": "environmental:city",
     "indicator": "Community sensors reporting"
@@ -34,7 +34,7 @@
     },
     {
       "city": "bali",
-      "value": 54,
+      "value": 51,
       "unit": "active kits / 20 km",
       "total_registered": 500
     }
