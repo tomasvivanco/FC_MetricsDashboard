@@ -1,8 +1,8 @@
 {
   "slug": "smart-citizen",
   "source": "Smart Citizen API (api.smartcitizen.me/v0/devices, near+within)",
-  "fetched_at": "2026-11-30T19:18:37.488Z",
-  "observation_date": "2026-11-30",
+  "fetched_at": "2026-12-07T19:41:35.265Z",
+  "observation_date": "2026-12-07",
   "binds_to": {
     "cell": "environmental:city",
     "indicator": "Community sensors reporting"
@@ -16,7 +16,7 @@
   "values": [
     {
       "city": "boston",
-      "value": 24,
+      "value": 22,
       "unit": "active kits / 20 km",
       "total_registered": 500
     },
@@ -28,13 +28,13 @@
     },
     {
       "city": "santiago",
-      "value": 34,
+      "value": 31,
       "unit": "active kits / 20 km",
       "total_registered": 500
     },
     {
       "city": "bali",
-      "value": 51,
+      "value": 49,
       "unit": "active kits / 20 km",
       "total_registered": 500
     }
